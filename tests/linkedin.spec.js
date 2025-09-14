@@ -1,7 +1,7 @@
 // linkedin.spec.js
 const { test, expect } = require('@playwright/test');
 
-// 🔹 Reusable login function
+//  Reusable login function
 async function login(page, username, password) {
   await page.goto('https://www.linkedin.com/login');
   await page.fill('#username', username);
